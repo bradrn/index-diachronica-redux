@@ -147,3 +147,46 @@
           value: stressed
           notes:
             - ‘Words usually bear a main accent on the penultimate syllable’
+- root: pine
+  inventory:
+    - source: ringe_germanic_2017
+      consonants:
+        - ["*p", "*t", "*ḱ", "*k", "*kʷ", ""]
+        - ["*b", "*d", "*ǵ", "*g", "*gʷ", ""]
+        - ["*bʰ", "*dʰ", "*ǵʰ", "*gʰ", "*gʷʰ", ""]
+        - ["", "*s", "", "*h₂", "*h₃", "", "*h₁"]
+        - ["*w", "", "*j", "", "", ""]
+        - ["*m", "*n", "", "", "", ""]
+        - ["", "*r", "", "", "", ""]
+        - ["", "*l", "", "", "", ""]
+      cnotes:
+        - The exact identities of the laryngeals 'can be reconstructed only approximately, and their position in the chart above should not be taken very seriously; note especially that the third laryngeal did not pattern like a labiovelar consonant.' There were also syllabic resonants
+      vowels:
+        - ["i", "ī", "ū", "u"]
+        - ["e", "ē", "ō", "o"]
+        - ["a", "ā", "", ""]
+      vnotes: []
+      supras:
+        - type: binary
+          value: stressed
+          notes: []
+- root: pgmc
+  inventory:
+    - source: ringe_germanic_2017
+      consonants:
+        - ["*p", "*t", "", "", "*k", "*kʷ"]
+        - ["*b", "*d", "*z", "", "*g", "*gʷ"]
+        - ["*f", "*þ", "*s", "", "*h", "*hʷ"]
+        - ["*m", "*n", "", "", "", ""]
+        - ["*w", "*l", "*r", "*j", "", ""]
+      cnotes: *h is actually /x/
+      vowels:
+        - ["i", "ī", "", "", "ū" "u"]
+        - ["e", "ē", "ê", "ô", "ō", ""]
+        - ["a", "ā", "", "", "", ""]
+      vnotes: *ā occurred 'only in the present-stem sufﬁx *-ai- ~ *-ā-'. There were also nasalized vowels.
+      supras:
+        - type: binary
+          value: stressed
+          notes:
+            - Stress is always in the first syllable
